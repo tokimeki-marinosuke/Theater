@@ -246,6 +246,66 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!1001 &364356809
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 200000001, guid: c21999b54a00491ba22a7f3e0112ab88, type: 3}
+      propertyPath: m_Name
+      value: Shishimaru
+      objectReference: {fileID: 0}
+    - target: {fileID: 200000002, guid: c21999b54a00491ba22a7f3e0112ab88, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.07
+      objectReference: {fileID: 0}
+    - target: {fileID: 200000002, guid: c21999b54a00491ba22a7f3e0112ab88, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.0000002927536
+      objectReference: {fileID: 0}
+    - target: {fileID: 200000002, guid: c21999b54a00491ba22a7f3e0112ab88, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.2643626
+      objectReference: {fileID: 0}
+    - target: {fileID: 200000002, guid: c21999b54a00491ba22a7f3e0112ab88, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 200000002, guid: c21999b54a00491ba22a7f3e0112ab88, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200000002, guid: c21999b54a00491ba22a7f3e0112ab88, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200000002, guid: c21999b54a00491ba22a7f3e0112ab88, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200000002, guid: c21999b54a00491ba22a7f3e0112ab88, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200000002, guid: c21999b54a00491ba22a7f3e0112ab88, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 200000002, guid: c21999b54a00491ba22a7f3e0112ab88, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 200000001, guid: c21999b54a00491ba22a7f3e0112ab88, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 674921676}
+  m_SourcePrefab: {fileID: 100100000, guid: c21999b54a00491ba22a7f3e0112ab88, type: 3}
 --- !u!1 &471640715
 GameObject:
   m_ObjectHideFlags: 0
@@ -358,6 +418,133 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 471640715}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &498352465 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: d3ab3f61633b6e942b5fa8003855384c, type: 3}
+  m_PrefabInstance: {fileID: 1680213742}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &498352467
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 498352465}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b870159670f4ab045bcda02421a357c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShishimaruGreeter
+  detector: {fileID: 563972293}
+  leftWall: {fileID: 0}
+  rightWall: {fileID: 0}
+  wallMargin: 0.5
+  wanderRangeX: 1.5
+  backWall: {fileID: 0}
+  counter: {fileID: 0}
+  counterHalfWidth: 0.9
+  counterHalfDepth: 0.35
+  frontLineOffset: 0.6
+  walkSpeed: 0.4
+  minPause: 1.5
+  maxPause: 4
+  maxYaw: 50
+  turnSpeedDeg: 90
+  smoothing: 3
+  invertDirection: 0
+  greetingState: Greeting
+  greetingCooldown: 15
+  greetingSeconds: 4
+  resumeDelay: 3
+--- !u!1 &563972292
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 563972294}
+  - component: {fileID: 563972293}
+  m_Layer: 0
+  m_Name: YoloDetector
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &563972293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 563972292}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 125089d720618b645b2153e2f9bcdab9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YoloPoseDetector
+  modelAsset: {fileID: 5022602860645237092, guid: 221b2f445c0495345b99889d2d653406, type: 3}
+  preview: {fileID: 0}
+  cameraWidth: 1280
+  cameraHeight: 720
+  confidenceThreshold: 0.5
+  inferenceInterval: 0.1
+  inputSize: 1280
+--- !u!4 &563972294
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 563972292}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.75, y: 1.225, z: 1.75}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &674921675 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 200000001, guid: c21999b54a00491ba22a7f3e0112ab88, type: 3}
+  m_PrefabInstance: {fileID: 364356809}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &674921676
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 674921675}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b870159670f4ab045bcda02421a357c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShishimaruGreeter
+  detector: {fileID: 563972293}
+  leftWall: {fileID: 1290594845}
+  rightWall: {fileID: 1744677765}
+  wallMargin: 0.5
+  wanderRangeX: 1.5
+  backWall: {fileID: 1246204043}
+  counter: {fileID: 2056974589}
+  counterHalfWidth: 0.9
+  counterHalfDepth: 0.35
+  frontLineOffset: 0.6
+  walkSpeed: 0.4
+  minPause: 1.5
+  maxPause: 4
+  maxYaw: 50
+  turnSpeedDeg: 40
+  smoothing: 3
+  invertDirection: 0
+  greetingState: Greeting
+  greetingCooldown: 15
+  greetingSeconds: 4
+  resumeDelay: 3
 --- !u!1 &845477678
 GameObject:
   m_ObjectHideFlags: 0
@@ -1235,10 +1422,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: shishimaru_model
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d3ab3f61633b6e942b5fa8003855384c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d3ab3f61633b6e942b5fa8003855384c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 498352467}
   m_SourcePrefab: {fileID: 100100000, guid: d3ab3f61633b6e942b5fa8003855384c, type: 3}
 --- !u!1 &1701431927
 GameObject:
@@ -1545,3 +1739,5 @@ SceneRoots:
   - {fileID: 1680213742}
   - {fileID: 1701431928}
   - {fileID: 2056974589}
+  - {fileID: 563972294}
+  - {fileID: 364356809}
